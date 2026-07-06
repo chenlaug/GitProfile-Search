@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <title>Api Github</title>
+  </head>
+  <body>
+    <section class="SearchUser">
+      <h1>Recherche de profil GitHub</h1>
+      <div>
+        <input
+          class="inputSearch"
+          type="text"
+          placeholder="Put a name here."
+          name="SearchUser"
+          id="SearchUser"
+        />
+        <button onclick="inputName()" class="buttonSearch">Search</button>
+      </div>
+    </section>
+    <p class="etat" id="etat">Look for someone</p>
+    <section class="CardProfile" id="CardProfile">
+      <section class="CardProfile_Content">
+        <img src="" alt="" class="imageDuProfile" id="imageDuProfile" />
+        <div clas>
+          <p id="name"></p>
+          <div class="CardProfile_Content_follow">
+            <p>followers : <span id="followers"></span></p>
+            <p>following : <span id="following"></span></p>
+          </div>
+        </div>
+      </section>
+      <section class="CardProfile_Info">
+        <p class="bio" id="bio"></p>
+        <p>email : <span id="email"></span></p>
+        <p>blog : <span id="blog"></span></p>
+        <p>company : <span id="company"></span></p>
+
+        <p>Twitter : <span id="twitter_username"></span></p>
+      </section>
+      <section class="CardProfile_footer">
+        <p id="public_repos"></p>
+        <a
+          href=""
+          alt
+          target="_blank"
+          rel="noopener noreferrer"
+          id="LinkProfile"
+        >
+          Voir Profile
+        </a>
+      </section>
+    </section>
+  </body>
+</html>

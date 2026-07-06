@@ -1,0 +1,120 @@
+* {
+  background-color: #12161c;
+  color: white;
+}
+p {
+  background-color: inherit;
+}
+
+h1 {
+  color: #7d8086;
+}
+
+.SearchUser {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputSearch {
+  border: #34383f solid 1px;
+  border-radius: 9px;
+  padding: 9px;
+}
+
+.buttonSearch {
+  background-color: #43c07a;
+  border-radius: 9px;
+  padding: 9px;
+  color: black;
+  border: inherit;
+}
+
+.CardProfile {
+  display: none;
+  margin-top: 50px;
+  width: 420px;
+  max-width: 100%;
+  background: oklch(0.2 0.014 260);
+  border: 1px solid oklch(0.32 0.014 260);
+  border-radius: 16px;
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+  position: static;
+  margin-inline: auto;
+}
+
+.CardProfile_head {
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px 28px 0;
+}
+
+.hireable {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: oklch(0.27 0.05 155 / 0.9);
+  border: 1px solid oklch(0.55 0.13 155 / 0.5);
+  padding: 5px 10px 5px 8px;
+  border-radius: 20px;
+}
+
+.CardProfile_Content {
+  padding: 24px 28px 24px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.imageDuProfile {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  flex: none;
+  overflow: hidden;
+  border: 2px solid oklch(0.34 0.014 260);
+  background: repeating-linear-gradient(
+    135deg,
+    oklch(0.27 0.014 260) 0px,
+    oklch(0.27 0.014 260) 6px,
+    oklch(0.24 0.014 260) 6px,
+    oklch(0.24 0.014 260) 12px
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.CardProfile_Content_follow {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.bio {
+  padding: 0 28px 20px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: oklch(0.82 0.01 260);
+}
+
+.CardProfile_footer {
+  padding: 16px 28px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.CardProfile_Info {
+  padding: 18px 28px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.etat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
